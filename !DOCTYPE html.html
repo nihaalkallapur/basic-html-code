@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<metacharset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SimpleCalculator</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+<divclass="calculator">
+<h1>Simple Calculator</h1>
+<div>
+<input type="number" id="number1" placeholder="Enter first number">
+</div>
+<div>
+<input type="number" id="number2" placeholder="Enter second number (optional)">
+</div>
+<div>
+<button onclick="calculate('sum')">Sum</button>
+<button onclick="calculate('difference')">Difference</button>
+<button onclick="calculate('product')">Product</button>
+<button onclick="calculate('quotient')">Quotient</button>
+<button onclick="calculate('remainder')">Remainder</button>
+<button onclick="calculate('power')">Power</button>
+<button onclick="calculate('square')">Square</button>
+<button onclick="calculate('sqrt')">Square Root</button>
+</div>
+<h2>Result: <span id="result">0</span></h2>
+</div>
+<script src="script1.js"></script>
+</body>
+</html>
